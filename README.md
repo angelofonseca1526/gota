@@ -24,7 +24,7 @@ O celular e o computador precisam estar no mesmo Wi-Fi. Se a rede não deixar, u
 
 ## Feito por
 
-> **Etapa 3 (E31):** o seu nome e o link do seu GitHub.
+Angelo Rafael
 
 ---
 

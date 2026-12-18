@@ -29,7 +29,7 @@ export default function App() {
       <View style={estilos.topo}>
         <Image source={require('./assets/gota.png')} style={estilos.gota} />
         <Text style={estilos.titulo}>Gota</Text>
-        <Text style={estilos.saudacao}>Olá! Bora beber água hoje?</Text>
+        <Text style={estilos.saudacao}>Olá, Angelo Rafael! Bora beber água hoje?</Text>
       </View>
 
       <ProgressoMeta total={total} meta={META_DIARIA} />
