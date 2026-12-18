@@ -16,15 +16,12 @@ O celular e o computador precisam estar no mesmo Wi-Fi. Se a rede não deixar, u
 
 ## Prints
 
-> **Etapa 3 (E31):** tire dois prints do app no celular, um com a lista vazia e um com três
-> copos registrados. Salve no computador como `docs/vazio.png` e `docs/com-registros.png`
-> e troque este parágrafo por estas duas linhas:
-> `![Gota com a lista vazia](docs/vazio.png)`
-> `![Gota com três copos registrados](docs/com-registros.png)`
+![Gota com a lista vazia](docs/vazio.png)
+![Gota com três copos registrados](docs/com-registros.png)
 
 ## Feito por
 
-Angelo Rafael
+Angelo Rafael - [GitHub](https://github.com/angelofonseca1526)
 
 ---
 
